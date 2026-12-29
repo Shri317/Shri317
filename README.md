@@ -5,8 +5,8 @@
   <p align="center">
   <img src="./Pro_normal.jpeg"
        alt="Shriyansh Barsaiya"
-       width="180"
-       height="180"
+       width="200"
+       height="200"
        style="border-radius: 50%; object-fit: cover;">
   </p>
 </picture>
