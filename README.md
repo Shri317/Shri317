@@ -186,22 +186,6 @@ A collection of practical AI and ML projects developed as part of internship ass
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Shri317&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shri317&layout=compact&theme=tokyonight&hide_border=true" />
-
-  <br/>
-
-  <img src="https://streak-stats.demolab.com?user=Shri317&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with people, exploring new technologies, collaborating on projects, and learning from the developer community.
