@@ -49,8 +49,7 @@ I enjoy transforming raw data into meaningful insights, developing interactive d
 
 - Specialization: Information Technology
 - University: Barkatullah University
-- Current Semester: 7th Semester
-- CGPA: 7.56
+
 
 ---
 
