@@ -208,7 +208,4 @@ I'm always interested in connecting with people, exploring new technologies, col
   **Data → Analysis → Visualization → Insights → Impact**
 
   *"Turning curiosity into knowledge and knowledge into meaningful solutions."*
-
-  ![Profile Views](https://komarev.com/ghpvc/?username=Shri317&color=blue&style=flat-square&label=Profile+Views)
-
 </div>
