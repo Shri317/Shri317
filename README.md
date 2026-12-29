@@ -2,7 +2,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" alt="Shriyansh Barsaiya — Data Analytics, Data Science and Business Intelligence">
+  <p align="center">
+  <img src="./Pro_normal.jpeg"
+       alt="Shriyansh Barsaiya"
+       width="180"
+       height="180"
+       style="border-radius: 50%; object-fit: cover;">
+  </p>
 </picture>
 </div>
 
